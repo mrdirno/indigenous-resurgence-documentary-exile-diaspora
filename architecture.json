@@ -1,0 +1,160 @@
+{
+  "book_id": "indigenous_resurgence_documentary_exile_diaspora",
+  "title": "The Archive and the River",
+  "tagline": "When the land rejects the map, a family's journey through exile becomes the only documentary that matters.",
+  "target_words": 70000,
+  "actual_words": 64592,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Embodied Sovereignty vs. Archival Proof",
+    "The Diaspora of Knowledge",
+    "Exile as a State of Witness",
+    "Documentary as an Act of Return"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Splice",
+      "words": 2700
+    },
+    {
+      "ch": 2,
+      "title": "The Uninvited",
+      "words": 2500
+    },
+    {
+      "ch": 3,
+      "title": "The Old Trapline",
+      "words": 2600
+    },
+    {
+      "ch": 4,
+      "title": "What Chloe Carries",
+      "words": 2800
+    },
+    {
+      "ch": 5,
+      "title": "The Adhesion Map",
+      "words": 2700
+    },
+    {
+      "ch": 6,
+      "title": "Berlin on a Laptop",
+      "words": 2900
+    },
+    {
+      "ch": 7,
+      "title": "The Clear-Cut Frame",
+      "words": 2600
+    },
+    {
+      "ch": 8,
+      "title": "Janine's Vertical Desert",
+      "words": 2800
+    },
+    {
+      "ch": 9,
+      "title": "The Muskeg Test",
+      "words": 2500
+    },
+    {
+      "ch": 10,
+      "title": "Koda's Debt",
+      "words": 2400
+    },
+    {
+      "ch": 11,
+      "title": "The Missionary's Words",
+      "words": 2700
+    },
+    {
+      "ch": 12,
+      "title": "Signal from the Hydro Line",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "The Evacuation Lens",
+      "words": 3000
+    },
+    {
+      "ch": 14,
+      "title": "Elsie in Buckskin",
+      "words": 2500
+    },
+    {
+      "ch": 15,
+      "title": "The Grant That Dried Up",
+      "words": 2800
+    },
+    {
+      "ch": 16,
+      "title": "David's Patagonia Jacket",
+      "words": 2600
+    },
+    {
+      "ch": 17,
+      "title": "Four Days of Biscuits",
+      "words": 2400
+    },
+    {
+      "ch": 18,
+      "title": "The Helicopter's Promise",
+      "words": 2700
+    },
+    {
+      "ch": 19,
+      "title": "Recording the Groan",
+      "words": 2900
+    },
+    {
+      "ch": 20,
+      "title": "The Language of Boundaries",
+      "words": 2800
+    },
+    {
+      "ch": 21,
+      "title": "City of Glass, River of Mud",
+      "words": 3000
+    },
+    {
+      "ch": 22,
+      "title": "The Final Interview",
+      "words": 3100
+    },
+    {
+      "ch": 23,
+      "title": "Not Relocated",
+      "words": 3200
+    },
+    {
+      "ch": 24,
+      "title": "The Living Archive",
+      "words": 3500
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character must explain a sacred site using only the language of a colonial surveyor's report.",
+      "Draft a 'video log' entry from Chloe's perspective, realizing her documentary subject is now her survival guide.",
+      "Compose a tense dialogue between Alma and a helicopter pilot who cannot understand why she won't leave without the 'documents'.",
+      "Imagine a letter from Janine to Koda, describing the 'climate vulnerability' news segment, unaware he is in the shot."
+    ],
+    "technical": [
+      "Build an interactive map that layers the 1913 adhesion boundaries over a real-time satellite view of the story's setting, showing erosion and clear-cuts.",
+      "Design a speculative digital archive where each 'document' (map, photo, audio) is 'unlocked' by contributing a contemporary story of land stewardship or displacement."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Luis Alberto Urrea",
+      "Katherine Boo",
+      "Amitav Ghosh",
+      "Robin Wall Kimmerer"
+    ]
+  },
+  "cover_prompt": "A family of three, their backs to the viewer, carries woven baskets overflowing not with belongings but with glowing, root-like filaments of ancestral knowledge, wading across a slow-moving river whose dark waters reflect a sky filled with collapsing, ghostly architectural blueprints and fragmented maps, [Detailed Scene & Context: set in a twilight liminal landscape where the riverbanks are made of layered, peeling archival parchment and the trees are skeletal shelves holding decaying ledgers], [Artistic Style & Medium: in the atmospheric, textured, and symbolically dense style of a Zdzisław Beksiński painting, rendered with the tactile, emotional depth of an Anselm Kiefer mixed-media artwork, combining oil painting, charcoal, and embedded organic elements], [Composition & Camera: book cover framing, a centered and wide cinematic shot from a low angle behind the figures, emphasizing their journey against the vast, decaying archive of the land], [Lighting & Color Palette: dramatic chiaroscuro lighting with a single source of warm, amber light emanating from the knowledge in their baskets, cutting through a cool, desaturated palette of slate blues, weathered parchment browns, and deep umbers], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
